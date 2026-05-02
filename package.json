@@ -1,0 +1,27 @@
+{
+  "name": "gasparov-live-game",
+  "version": "1.0.0",
+  "description": "This is an in-browser game that I'm going to vibe code and turn into a profitable product.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "webpack",
+    "dev": "webpack serve",
+    "deploy": "git subtree push --prefix dist origin gh-pages"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mp-v99/gasparov-live-game.git"
+  },
+  "keywords": [],
+  "author": "Max Pons",
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/mp-v99/gasparov-live-game/issues"
+  },
+  "homepage": "https://github.com/mp-v99/gasparov-live-game#readme",
+  "devDependencies": {
+    "webpack": "^5.106.2",
+    "webpack-cli": "^7.0.2"
+  }
+}
